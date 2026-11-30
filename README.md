@@ -25,4 +25,4 @@ Built with the help of GitHub Copilot to write functions faster and optimize cod
 
 ## 🚀 How to Run
 ```bash
-python_adventure_game.py
+python adventure_game.py
