@@ -24,5 +24,10 @@ Built with the help of GitHub Copilot to write functions faster and optimize cod
 - Reduced code writing time by 40%
 
 ## 🚀 How to Run
-```bash
-python adventure_game.py
+`bash`
+- `python_adventure_game.py`
+
+## 👤 Author
+Vikas Gupta | BBA @ IGNOU | Data Analytics @ Simplilearn
+- Skills: SQL, Python, Excel, Power BI, Tableau
+- Seeking: Remote Data Analyst Intern
